@@ -3932,6 +3932,22 @@
     { "id": "feijao    ", "valor_num": 357.14 },
     { "id": "leite     ", "valor_num": 2.765 }
    ]
+  },
+  {
+  "data": "03/12/2026",
+  "commodities": [
+    { "id": "soja      ", "valor_num": 165.91, "var_mes": 0.49 },
+    { "id": "milho     ", "valor_num": 67.28, "var_mes": -1.02 },
+    { "id": "boi-gordo ", "valor_num": 397.7, "var_mes": -0.1 },
+    { "id": "cafe      ", "valor_num": 1625.26, "var_mes": -1.82 },
+    { "id": "acucar    ", "valor_num": 134.29, "var_mes": 1.45 },
+    { "id": "frango    ", "valor_num": 8.21, "var_mes": -0.97 },
+    { "id": "suino     ", "valor_num": 4.8, "var_mes": -0.3 },
+    { "id": "trigo     ", "valor_num": 94.1, "var_mes": -0.86 },
+    { "id": "arroz     ", "valor_num": 81.61, "var_mes": -0.24 },
+    { "id": "feijao    ", "valor_num": 365.72 },
+    { "id": "leite     ", "valor_num": 2.6227 }
+   ]
   }
  ]
 }
